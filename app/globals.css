@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 20% 97%;
+  --foreground: 220 18% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 18% 8%;
+  --muted: 210 18% 94%;
+  --muted-foreground: 215 9% 42%;
+  --primary: 222 20% 11%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 12% 93%;
+  --secondary-foreground: 220 18% 13%;
+  --accent: 205 45% 94%;
+  --accent-foreground: 205 76% 24%;
+  --destructive: 0 72% 44%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 16% 86%;
+  --input: 214 16% 86%;
+  --ring: 215 18% 20%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+.tax-form-grid {
+  background-image:
+    linear-gradient(hsl(var(--border)) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--border)) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
